@@ -1,0 +1,10 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: sukyung-workstation-web:compose
+    container_name: workstation-compose-web
+    ports:
+      - "8083:80"
+    restart: unless-stopped
